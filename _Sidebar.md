@@ -1,0 +1,3 @@
+* Home
+* Architecture
+* Contact us
